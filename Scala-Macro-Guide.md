@@ -28,7 +28,7 @@ Scala Expression | AST
 -----------------|-----------------------
 `a.method()`     | `Apply(Select(Ident(newTermName("a")), newTermName("method")), List())`
 `a.method(1, b)` | `Apply(Select(Ident(newTermName("a")), newTermName("method")), List(Literal(Constant(1)), Ident(newTermName("b"))))`
-`a(1, b)`        | `Apply(Select(Ident(newTermName("a")), newTermName("apply")), List(Literal(Constant(1)), Ident(newTermName("b"))))
+`a(1, b)`        | `Apply(Select(Ident(newTermName("a")), newTermName("apply")), List(Literal(Constant(1)), Ident(newTermName("b"))))`
 `a + 1`          | `Apply(Select(Ident(newTermName("a")), newTermName("$plus")), List(Literal(Constant(1))))`
 `new A(1)`       | `Apply(Select(New(Ident(newTypeName("A"))), nme.CONSTRUCTOR), List(Literal(Constant(1))))`
 
